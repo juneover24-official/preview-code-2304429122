@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-11-29T01:10:54+00:00",
+  "updated_at": "2026-11-29T09:03:50+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -226,6 +226,12 @@
       "file": "布丁布丁①.bds",
       "thumb": "布丁布丁①.bds_py_26_light_thumb.png",
       "full": "布丁布丁①.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "杳の黑执事",
+      "file": "黑执事.bds",
+      "thumb": "黑执事.bds_py_26_light_thumb.png",
+      "full": "黑执事.bds_py_26_light_thumb.png"
     }
   ]
 }
