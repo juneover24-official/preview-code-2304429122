@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-12-01T10:13:54+00:00",
+  "updated_at": "2026-12-01T10:14:04+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -256,6 +256,12 @@
       "file": "小马宝莉脆.bds",
       "thumb": "小马宝莉脆.bds_py_26_light_thumb.png",
       "full": "小马宝莉脆.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "杳の小马宝莉 闷",
+      "file": "小马宝莉闷.bds",
+      "thumb": "小马宝莉闷.bds_py_26_light_thumb.png",
+      "full": "小马宝莉闷.bds_py_26_light_thumb.png"
     }
   ]
 }
