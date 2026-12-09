@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-12-09T08:23:36+00:00",
+  "updated_at": "2026-12-09T08:23:45+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -280,6 +280,12 @@
       "file": "怪盗基德脆.bds",
       "thumb": "怪盗基德脆.bds_py_26_light_thumb.png",
       "full": "怪盗基德脆.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "杳の怪盗基德 闷",
+      "file": "怪盗基德闷.bds",
+      "thumb": "怪盗基德闷.bds_py_26_light_thumb.png",
+      "full": "怪盗基德闷.bds_py_26_light_thumb.png"
     }
   ]
 }
