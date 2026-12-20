@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-12-20T11:35:14+00:00",
+  "updated_at": "2026-12-20T11:43:17+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -347,6 +347,13 @@
       "file": "猫娘乐园闷.bds",
       "thumb": "猫娘乐园闷.bds_py_26_light_thumb.png",
       "full": "猫娘乐园闷.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "杳の猫娘乐园 闷",
+      "file": "猫娘乐园闷.bdi",
+      "thumb": "猫娘乐园闷.bdi_py_26_light_thumb.png",
+      "full": "猫娘乐园闷.bdi_py_26_light_thumb.png",
+      "file_id": "f76f6b32b2533fc69e768224cdda85ae"
     }
   ]
 }
