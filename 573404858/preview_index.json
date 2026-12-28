@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-12-28T10:39:41+00:00",
+  "updated_at": "2026-12-28T11:47:10+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -459,6 +459,13 @@
       "file": "永会22一.bds",
       "thumb": "永会22一.bds_py_26_light_thumb.png",
       "full": "永会22一.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "杳の永会22音效二",
+      "file": "永会22二.bds",
+      "thumb": "永会22二.bds_py_26_light_thumb.png",
+      "full": "永会22二.bds_py_26_light_thumb.png",
+      "file_id": "042b3ace673b726e65694ede75fb74a5"
     }
   ]
 }
