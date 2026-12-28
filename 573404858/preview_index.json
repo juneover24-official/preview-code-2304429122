@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-12-28T08:30:21+00:00",
+  "updated_at": "2026-12-28T08:32:29+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -399,6 +399,13 @@
       "thumb": "天下最萌cc猫盲打闷.bds_py_26_light_thumb.png",
       "full": "天下最萌cc猫盲打闷.bds_py_26_light_thumb.png",
       "file_id": "303404fdcf1e3c752fab3cacc26ad57d"
+    },
+    {
+      "name": "杳の天下最萌cc猫字母闷",
+      "file": "天下最萌cc猫字母闷.bds",
+      "thumb": "天下最萌cc猫字母闷.bds_py_26_light_thumb.png",
+      "full": "天下最萌cc猫字母闷.bds_py_26_light_thumb.png",
+      "file_id": "5232f425a0a6b8f9b4d3917d0a703a74"
     }
   ]
 }
