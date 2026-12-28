@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-12-28T09:10:14+00:00",
+  "updated_at": "2026-12-28T09:10:57+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -420,6 +420,13 @@
       "thumb": "Aqua_Loading机械.bds_py_26_light_thumb.png",
       "full": "Aqua_Loading机械.bds_py_26_light_thumb.png",
       "file_id": "49d48582e3c22939bdf488935333da68"
+    },
+    {
+      "name": "杳のAqua_Loading 脆",
+      "file": "Aqua_Loading脆.bds",
+      "thumb": "Aqua_Loading脆.bds_py_26_light_thumb.png",
+      "full": "Aqua_Loading脆.bds_py_26_light_thumb.png",
+      "file_id": "5388d9ad507a1173b5307bf7a231c917"
     }
   ]
 }
