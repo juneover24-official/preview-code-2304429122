@@ -1,7 +1,7 @@
 {
   "qq_number": "2304429122",
   "group_number": "573404858",
-  "updated_at": "2026-12-28T08:32:29+00:00",
+  "updated_at": "2026-12-28T09:04:36+00:00",
   "skins": [
     {
       "name": "杳の清莲",
@@ -406,6 +406,13 @@
       "thumb": "天下最萌cc猫字母闷.bds_py_26_light_thumb.png",
       "full": "天下最萌cc猫字母闷.bds_py_26_light_thumb.png",
       "file_id": "5232f425a0a6b8f9b4d3917d0a703a74"
+    },
+    {
+      "name": "杳の幸运星 机械音",
+      "file": "幸运星机械音.bds",
+      "thumb": "幸运星机械音.bds_py_26_light_thumb.png",
+      "full": "幸运星机械音.bds_py_26_light_thumb.png",
+      "file_id": "d4e428512a0320df644043d2d561754a"
     }
   ]
 }
